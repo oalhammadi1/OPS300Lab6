@@ -5,6 +5,7 @@ metadata:
   labels:
     app: web
     course: OPS300
+    updated: "v2"
 spec:
   replicas: 3
   selector:
